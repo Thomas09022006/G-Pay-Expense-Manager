@@ -41,7 +41,7 @@ expense-sharing/
 
 Clone the repository:
 
-git clone https://github.com/your-username/expense-sharing.git
+git clone https://github.com/Thomas09022006/G-Pay-Expense-Manager.git
 
 Install dependencies:
 
